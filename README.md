@@ -19,8 +19,8 @@
 ## 📊 Estatísticas
 
 <div align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=luanhfc&show_icons=true&theme=github_dark&include_all_commits=true&count_private=true"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=luanhfc&layout=compact&langs_count=7&theme=github_dark"/>
+  <img height="180em" src="https://raw.githubusercontent.com/luanhfc/luanhfc/output/stats.svg" alt="Estatísticas do GitHub" />
+  <img height="180em" src="https://raw.githubusercontent.com/luanhfc/luanhfc/output/top-langs.svg" alt="Linguagens mais usadas" />
 </div>
 
 ---
@@ -28,5 +28,5 @@
 ## 🔥 Streak
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=luanhfc&theme=dark&hide_border=true&locale=pt_BR" alt="GitHub Streak" />
+  <img src="https://raw.githubusercontent.com/luanhfc/luanhfc/output/streak.svg" alt="Sequência de contribuições" />
 </div>
