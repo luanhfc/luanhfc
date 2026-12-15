@@ -9,7 +9,7 @@ Enfermeiro que virou dev. Hoje estou construindo uma startup de tecnologia e ino
 ## 🛠️ Tecnologias
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=ts,js,python,html,css,bash,react,astro,tailwind,bootstrap,vite,nodejs,express,nestjs,prisma,postgres,mongodb,supabase,docker,cloudflare,githubactions,linux,vitest,jest,git,vscode&perline=13" alt="TypeScript, JavaScript, Python, HTML, CSS, Bash, React, Astro, Tailwind, Bootstrap, Vite, Node.js, Express, NestJS, Prisma, PostgreSQL, MongoDB, Supabase, Docker, Cloudflare, GitHub Actions, Linux, Vitest, Jest, Git, VS Code" />
+  <img width="540" src="https://skillicons.dev/icons?i=ts,js,python,html,css,bash,react,astro,tailwind,bootstrap,vite,nodejs,express,nestjs,prisma,postgres,mongodb,supabase,docker,cloudflare,githubactions,linux,vitest,jest,git,vscode&perline=13" alt="TypeScript, JavaScript, Python, HTML, CSS, Bash, React, Astro, Tailwind, Bootstrap, Vite, Node.js, Express, NestJS, Prisma, PostgreSQL, MongoDB, Supabase, Docker, Cloudflare, GitHub Actions, Linux, Vitest, Jest, Git, VS Code" />
 </p>
 
 ## 🐍 Contribuições
