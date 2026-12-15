@@ -32,7 +32,9 @@ jobs:
       - name: Generate stats cards
         run: node repo/scripts/generate-cards.mjs ${{ github.repository_owner }} dist
         env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          # STATS_TOKEN (opcional) dá leitura aos repositórios privados, para as
+          # linguagens deles entrarem no card. Sem ele, só os públicos contam.
+          GITHUB_TOKEN: ${{ secrets.STATS_TOKEN || secrets.GITHUB_TOKEN }}
 
       - name: Push to output branch
         uses: crazy-max/ghaction-github-pages@v3.1.0

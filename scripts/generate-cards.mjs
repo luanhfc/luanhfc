@@ -33,10 +33,24 @@ const { user } = await gql(
       followers { totalCount }
       pullRequests { totalCount }
       issues { totalCount }
+      publicRepos: repositories(ownerAffiliations: OWNER, privacy: PUBLIC) { totalCount }
       repositories(ownerAffiliations: OWNER, isFork: false, first: 100) {
-        totalCount
         nodes {
-          stargazerCount
+          nameWithOwner stargazerCount
+          languages(first: 10, orderBy: { field: SIZE, direction: DESC }) {
+            edges { size node { name color } }
+          }
+        }
+      }
+      # Repositórios de outros donos (ex.: organizações) em que houve contribuição.
+      # Os privados só aparecem se o token tiver acesso a eles.
+      repositoriesContributedTo(
+        first: 100
+        includeUserRepositories: false
+        contributionTypes: [COMMIT, PULL_REQUEST, PULL_REQUEST_REVIEW, REPOSITORY]
+      ) {
+        nodes {
+          nameWithOwner isFork
           languages(first: 10, orderBy: { field: SIZE, direction: DESC }) {
             edges { size node { name color } }
           }
@@ -84,7 +98,13 @@ const cc = user.contributionsCollection;
 const totalAllTime = calendar.reduce((s, [, n]) => s + n, 0);
 
 const langTotals = new Map();
-for (const repo of user.repositories.nodes)
+const langRepos = new Map(
+  [...user.repositories.nodes, ...user.repositoriesContributedTo.nodes.filter((r) => !r.isFork)].map((r) => [
+    r.nameWithOwner,
+    r,
+  ]),
+);
+for (const repo of langRepos.values())
   for (const { size, node } of repo.languages.edges) {
     const cur = langTotals.get(node.name) ?? { size: 0, color: node.color ?? "#8b949e" };
     cur.size += size;
@@ -163,7 +183,7 @@ function statsCard() {
     ["⭐", "Estrelas recebidas", stars],
     ["📝", "Commits (último ano)", cc.totalCommitContributions],
     ["🔀", "Pull requests", user.pullRequests.totalCount],
-    ["📦", "Repositórios públicos", user.repositories.totalCount],
+    ["📦", "Repositórios públicos", user.publicRepos.totalCount],
     ["🟩", "Contribuições (total)", totalAllTime],
   ];
   const body = [
@@ -229,5 +249,5 @@ await Promise.all([
   writeFile(join(outDir, "streak.svg"), streakCard()),
 ]);
 console.log(
-  `ok: ${totalAllTime} contribuições, streak atual ${current.len}, maior ${longest.len}, ${langs.length} linguagens`,
+  `ok: ${langRepos.size} repositórios nas linguagens, ${totalAllTime} contribuições, streak atual ${current.len}, maior ${longest.len}, ${langs.length} linguagens`,
 );
