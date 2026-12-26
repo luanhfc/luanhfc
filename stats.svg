@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="340" height="200" viewBox="0 0 340 200" role="img" aria-label="Estatísticas de Luan Henrique no GitHub">
+<title>Estatísticas de Luan Henrique no GitHub</title>
+<style>
+  text { font-family: 'Segoe UI', Ubuntu, 'Helvetica Neue', Sans-Serif; }
+  .t { font-size: 17px; font-weight: 600; fill: #58a6ff; }
+  .l { font-size: 13px; fill: #c9d1d9; }
+  .v { font-size: 13px; font-weight: 700; fill: #c9d1d9; }
+  .m { font-size: 11px; fill: #8b949e; }
+  .fade { opacity: 0; animation: fade .6s ease-out forwards; }
+  @keyframes fade { to { opacity: 1; } }
+</style>
+<rect x="0.5" y="0.5" width="339" height="199" rx="6" fill="#0d1117" stroke="#30363d"/>
+<text x="24" y="34" class="t">Estatísticas de Luan Henrique</text>
+<g class="fade" style="animation-delay:150ms" transform="translate(24 66)">
+  <text class="l">⭐  Estrelas recebidas:</text>
+  <text x="300" class="v" text-anchor="end">0</text>
+</g>
+<g class="fade" style="animation-delay:270ms" transform="translate(24 91)">
+  <text class="l">📝  Commits (último ano):</text>
+  <text x="300" class="v" text-anchor="end">23</text>
+</g>
+<g class="fade" style="animation-delay:390ms" transform="translate(24 116)">
+  <text class="l">🔀  Pull requests:</text>
+  <text x="300" class="v" text-anchor="end">1</text>
+</g>
+<g class="fade" style="animation-delay:510ms" transform="translate(24 141)">
+  <text class="l">📦  Repositórios públicos:</text>
+  <text x="300" class="v" text-anchor="end">5</text>
+</g>
+<g class="fade" style="animation-delay:630ms" transform="translate(24 166)">
+  <text class="l">🟩  Contribuições (total):</text>
+  <text x="300" class="v" text-anchor="end">372</text>
+</g>
+</svg>

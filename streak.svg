@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="690" height="190" viewBox="0 0 690 190" role="img" aria-label="Sequência de contribuições">
+<title>Sequência de contribuições</title>
+<style>
+  text { font-family: 'Segoe UI', Ubuntu, 'Helvetica Neue', Sans-Serif; }
+  .t { font-size: 17px; font-weight: 600; fill: #58a6ff; }
+  .l { font-size: 13px; fill: #c9d1d9; }
+  .v { font-size: 13px; font-weight: 700; fill: #c9d1d9; }
+  .m { font-size: 11px; fill: #8b949e; }
+  .fade { opacity: 0; animation: fade .6s ease-out forwards; }
+  @keyframes fade { to { opacity: 1; } }
+</style>
+<rect x="0.5" y="0.5" width="689" height="189" rx="6" fill="#0d1117" stroke="#30363d"/>
+<line x1="230" y1="40" x2="230" y2="150" stroke="#30363d"/>
+<line x1="460" y1="40" x2="460" y2="150" stroke="#30363d"/>
+<g class="fade" style="animation-delay:150ms" transform="translate(115 0)">
+  <text y="82" text-anchor="middle" style="font-size:32px;font-weight:700;fill:#c9d1d9">372</text>
+  <text y="112" text-anchor="middle" class="l" style="font-weight:600">Contribuições totais</text>
+  <text y="134" text-anchor="middle" class="m">21 jun 2023 – hoje</text>
+</g>
+<g class="fade" style="animation-delay:300ms" transform="translate(345 0)">
+  <text y="82" text-anchor="middle" style="font-size:32px;font-weight:700;fill:#ff9a1f">13</text>
+  <text y="112" text-anchor="middle" class="l" style="font-weight:600">🔥 Sequência atual</text>
+  <text y="134" text-anchor="middle" class="m">14 dez 2026 – 26 dez 2026</text>
+</g>
+<g class="fade" style="animation-delay:450ms" transform="translate(575 0)">
+  <text y="82" text-anchor="middle" style="font-size:32px;font-weight:700;fill:#39d353">13</text>
+  <text y="112" text-anchor="middle" class="l" style="font-weight:600">Maior sequência</text>
+  <text y="134" text-anchor="middle" class="m">14 dez 2026 – 26 dez 2026</text>
+</g>
+</svg>
