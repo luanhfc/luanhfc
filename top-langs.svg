@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="340" height="200" viewBox="0 0 340 200" role="img" aria-label="Linguagens mais usadas">
+<title>Linguagens mais usadas</title>
+<style>
+  text { font-family: 'Segoe UI', Ubuntu, 'Helvetica Neue', Sans-Serif; }
+  .t { font-size: 17px; font-weight: 600; fill: #58a6ff; }
+  .l { font-size: 13px; fill: #c9d1d9; }
+  .v { font-size: 13px; font-weight: 700; fill: #c9d1d9; }
+  .m { font-size: 11px; fill: #8b949e; }
+  .fade { opacity: 0; animation: fade .6s ease-out forwards; }
+  @keyframes fade { to { opacity: 1; } }
+</style>
+<rect x="0.5" y="0.5" width="339" height="199" rx="6" fill="#0d1117" stroke="#30363d"/>
+<text x="24" y="34" class="t">Linguagens mais usadas</text>
+<clipPath id="r"><rect x="24" y="50" width="292" height="8" rx="4"/></clipPath>
+<g clip-path="url(#r)"><rect x="24.00" y="50" width="169.31" height="8" fill="#f1e05a"/><rect x="193.31" y="50" width="97.00" height="8" fill="#663399"/><rect x="290.31" y="50" width="25.69" height="8" fill="#e34c26"/></g>
+<g class="fade" style="animation-delay:150ms" transform="translate(24 84)">
+  <circle cx="5" cy="-4" r="5" fill="#f1e05a"/>
+  <text x="16" class="l">JavaScript <tspan class="m">58,0%</tspan></text>
+</g>
+<g class="fade" style="animation-delay:250ms" transform="translate(174 84)">
+  <circle cx="5" cy="-4" r="5" fill="#663399"/>
+  <text x="16" class="l">CSS <tspan class="m">33,2%</tspan></text>
+</g>
+<g class="fade" style="animation-delay:350ms" transform="translate(24 110)">
+  <circle cx="5" cy="-4" r="5" fill="#e34c26"/>
+  <text x="16" class="l">HTML <tspan class="m">8,8%</tspan></text>
+</g>
+</svg>
